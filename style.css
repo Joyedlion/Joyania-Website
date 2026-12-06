@@ -128,7 +128,7 @@ html, body {
  
 .rivertext {
     text-decoration: none;
-    background: linear-gradient(90deg, #7FCDFF, #1DA2D8);
+    background: linear-gradient(90deg, #2ecc71, #00ff00);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -188,30 +188,30 @@ html, body {
 }
 .rivertext:hover {
     transform: scale(1.05);
-    color:#1DA2D8;
+    color:#2ecc71;
 }
 .nav1:hover {
     transform: scale(1.05);
-    color:#1DA2D8;
+    color:#2ecc71;
 }
 .nav2:hover {
     transform: scale(1.05);
-    color:#1DA2D8;
+    color:#2ecc71;
 }
 .nav3:hover {
     transform: scale(1.05);
-    color:#1DA2D8;
+    color:#2ecc71;
 }
 .logo:hover {
     transform: scale(1.05);
 }
 .server:hover {
     transform: scale(1.05);
-    color:#1DA2D8;
+    color:#2ecc71;
 }
 .dcserver:hover {
     transform: scale(1.05);
-    color:#1DA2D8;
+    color:#2ecc71;
 }
  
  
@@ -225,7 +225,7 @@ html, body {
 }
 .footer-river {
     text-decoration: none;
-    background: linear-gradient(90deg, #7FCDFF, #1DA2D8);
+    background: linear-gradient(90deg, #2ecc71, #00ff00);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
